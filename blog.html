@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blogs | AyurClinic</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Work+Sans&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+
+    <style>
+         :root {
+            --primary-color: #4f7e42;
+            --dark-green: #1b2d1b;
+            --light-bg: #f7fff5;
+            --highlight: #ffd700;
+        }
+        
+        body {
+            margin: 0;
+            font-family: 'Work Sans', sans-serif;
+            background: var(--light-bg);
+            color: #333;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .subpage-hero {
+            background: url('images/blog2.jpg') no-repeat center/cover;
+            padding: 140px 20px 90px;
+            position: relative;
+            text-align: center;
+            color: #fff;
+        }
+        
+        .subpage-hero::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(27, 45, 27, 0.6);
+            z-index: 0;
+        }
+        
+        .subpage-hero .container {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .subpage-hero h1 {
+            font-size: 3.2rem;
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 10px;
+        }
+        
+        .breadcrumb {
+            font-size: 1rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 5px;
+            margin-top: 10px;
+        }
+        
+        .breadcrumb a {
+            color: var(--highlight);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .breadcrumb a:hover {
+            color: #fff;
+        }
+        
+        .breadcrumb span {
+            color: #ddd;
+            margin: 0 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top custom-navbar">
+        <div class="container">
+            <a class="navbar-brand" href="#">🌿 AyurClinic</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav gap-3">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html">Treatments</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blogs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="faq.html">FAQs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="subpage-hero">
+        <div class="container">
+            <h1 data-aos="fade-up">Our Blogs</h1>
+            <div class="breadcrumb" data-aos="fade-up" data-aos-delay="100">
+                <a href="index.html">Home</a> <span>|</span> <span>Blogs</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="blog-section" id="blog">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Latest <span>Insights</span></h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+                Discover Ayurveda tips, healthy living guides, and healing stories from our experts.
+            </p>
+
+            <div class="blog-entry" data-aos="fade-right">
+                <div class="blog-img">
+                    <img src="images/blog1.jpg" alt="Blog 1">
+                    <div class="blog-date">12 Jul 2025</div>
+                </div>
+                <div class="blog-content">
+                    <h3>🌿 5 Everyday Herbs with Magical Healing Powers</h3>
+                    <p>
+                        From tulsi to turmeric, explore how simple herbs can treat inflammation, boost immunity, and rejuvenate your body naturally.
+                    </p>
+                    <a href="#" class="read-more">Read More →</a>
+                </div>
+            </div>
+
+            <div class="blog-entry reverse" data-aos="fade-left">
+                <div class="blog-img">
+                    <img src="images/blog2.jpg" alt="Blog 2">
+                    <div class="blog-date">04 Jul 2025</div>
+                </div>
+                <div class="blog-content">
+                    <h3>🧘‍♂️ Dinacharya: The Art of Daily Ayurvedic Routine</h3>
+                    <p>
+                        Discover ancient Ayurvedic rituals for optimal energy, digestion, and calm — all integrated into your modern lifestyle.
+                    </p>
+                    <a href="#" class="read-more">Read More →</a>
+                </div>
+            </div>
+
+            <div class="blog-entry" data-aos="fade-right">
+                <div class="blog-img">
+                    <img src="images/blog3.jpg" alt="Blog 3">
+                    <div class="blog-date">25 Jun 2025</div>
+                </div>
+                <div class="blog-content">
+                    <h3>💧 The Ayurvedic Approach to Detox & Cleanse</h3>
+                    <p>
+                        Learn the safe, natural way to eliminate toxins through panchakarma, herbal teas, and mindful eating practices.
+                    </p>
+                    <a href="#" class="read-more">Read More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="main-footer">
+        <div class="footer-overlay">
+            <img src="images/leaf1.png" class="footer-leaf leaf1" />
+            <img src="images/leaf2.png" class="footer-leaf leaf2" />
+        </div>
+
+        <div class="container">
+            <div class="footer-content" data-aos="fade-up">
+
+                <div class="footer-box">
+                    <h3>🌿 AyurClinic</h3>
+                    <p>Reviving ancient healing traditions to restore balance in your body, mind, and soul. Visit us for personalized Ayurvedic care.</p>
+                    <div class="footer-socials">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-whatsapp"></i></a>
+                        <a href="#"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-box">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Treatments</a></li>
+                        <li><a href="#doctors">Doctors</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-box">
+                    <h4>Contact Us</h4>
+                    <p><i class="bi bi-geo-alt-fill"></i> 123 Wellness Street, Pune</p>
+                    <p><i class="bi bi-telephone-fill"></i> +91 98765 43210</p>
+                    <p><i class="bi bi-envelope-fill"></i> contact@ayurclinic.com</p>
+                    <p><i class="bi bi-clock-fill"></i> Mon–Sat: 9am–7pm</p>
+                </div>
+
+                <div class="footer-box">
+                    <h4>Subscribe</h4>
+                    <p>Get wellness tips & clinic updates directly to your inbox.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email" required />
+                        <button type="submit"><i class="bi bi-send-fill"></i></button>
+                    </form>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                AyurClinic ©
+                <script>
+                    document.write(new Date().getFullYear());
+                </script>
+                All Rights Reserved | Designed & Developed by
+                <a href="https://edgelinktechnology.com/" target="_blank" class="fw-semibold text-decoration-underline" style="color: #ffffff;">
+    EdgeLink Technology Pvt. Ltd.
+  </a>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+    </script>
+
+    <!-- Custom JS -->
+    <script src="js/new.js"></script>
+</body>
+
+</html>
